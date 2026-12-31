@@ -15,4 +15,4 @@
 | `gitconfig/`   | Git config and global gitignore                    |
 | `lazygit/`     | Lazygit config                                     |
 | `vscodium/`    | VSCodium settings                                  |
-| `zsh/`        | Zsh config                                         |
+| `zsh/`         | Zsh config                                         |
