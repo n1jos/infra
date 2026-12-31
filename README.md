@@ -3,7 +3,7 @@
 Personal infrastructure, workstation configuration, and tools for my day-to-day work.
 
 > [!CAUTION]
-> These configurations are tailored to my setup.
+> These configurations are tailored to my setup.<br>
 > Review and adapt them before sourcing shell files or deploying any stack.
 
 ## Contents
