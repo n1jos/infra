@@ -1,4 +1,4 @@
-# 02. A Morgan Stanley-style DCF valuation
+# A Morgan Stanley-style DCF valuation
 
 Find out what a company is really worth
 

@@ -1,4 +1,4 @@
-# 03. A Bridgewater-inspired risk analysis
+# A Bridgewater-inspired risk analysis
 
 See the risks hiding in your portfolio
 

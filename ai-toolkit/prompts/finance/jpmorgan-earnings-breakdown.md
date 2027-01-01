@@ -1,4 +1,4 @@
-# 04. A JPMorgan-level earnings breakdown
+# A JPMorgan-level earnings breakdown
 
 Know what to expect before earnings day
 

@@ -1,4 +1,4 @@
-# 06. A Citadel-grade technical analysis
+# A Citadel-grade technical analysis
 
 Time your entries and exits
 

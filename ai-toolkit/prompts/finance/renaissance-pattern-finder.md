@@ -1,4 +1,4 @@
-# 09. A Renaissance-style pattern finder
+# A Renaissance-style pattern finder
 
 Spot the patterns most investors miss
 

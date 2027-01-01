@@ -1,4 +1,4 @@
-# 05. A BlackRock-style portfolio build
+# A BlackRock-style portfolio build
 
 Build a complete portfolio from scratch
 

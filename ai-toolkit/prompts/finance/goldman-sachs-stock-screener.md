@@ -1,4 +1,4 @@
-# 01. A Goldman Sachs-level stock screener
+# A Goldman Sachs-level stock screener
 
 Find the stocks that actually fit your goals
 

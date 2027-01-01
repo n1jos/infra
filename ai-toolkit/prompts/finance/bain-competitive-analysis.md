@@ -1,4 +1,4 @@
-# 08. A Bain-style competitive analysis
+# A Bain-style competitive analysis
 
 Find the strongest company in any sector
 

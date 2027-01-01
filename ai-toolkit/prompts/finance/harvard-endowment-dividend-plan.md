@@ -1,4 +1,4 @@
-# 07. A Harvard endowment-style dividend plan
+# A Harvard endowment-style dividend plan
 
 Build reliable passive income
 
